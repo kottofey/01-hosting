@@ -1,0 +1,18 @@
+/*
+ *  Import manager
+ *  _globals.scss must be included with @use in every scss file
+*/
+
+// Blocks
+
+@use "./blocks/page";
+@use "./blocks/header";
+@use "./blocks/main";
+@use "./blocks/topper";
+@use "./blocks/why-us";
+@use "./blocks/pricing";
+@use "./blocks/testimonials";
+@use "./blocks/cta";
+
+
+@use "./blocks/footer";

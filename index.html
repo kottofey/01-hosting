@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0" name="viewport">
+    <link rel="stylesheet" href="src/styles/index.scss">
+
+    <link
+        rel="icon"
+        type="image/png"
+        href="/favicon.png"
+    >
+
+    <title>Сайт вэб хостинга</title>
+</head>
+<body class="page-wrapper">
+
+<!--  Header  -->
+
+<header class="header">
+    <div class="header__left">
+        <a href="https://romeokontakt.ru">
+            <img
+                src="src/assets/header/logo.png"
+                alt="Logo"
+                height="60"
+                width="91"
+                class="header__logo"
+            >
+        </a>
+
+        <a href="#" class="header__link header__link--active">Our
+            Services</a>
+    </div>
+
+    <div class="header__center">
+        <a href="#" class="header__link ">About</a>
+        <a href="#" class="header__link">Blog&News</a>
+        <a href="#" class="header__link">Contact</a>
+    </div>
+
+    <div class="header__right">
+        <a href="#" class="header__link">Account</a>
+        <div class="header__divider"></div>
+        <p class="header__link header__link--phone header__link--no-hover"><a
+            href="tel:2349047322844">
+            +2349047322844</a></p>
+    </div>
+</header>
+
+<main class="main">
+
+    <!--  Topper  -->
+    <section class="topper">
+        <div class="topper__info">
+            <ul class="topper__crumbs crumbs">
+                <li class="crumbs__item">
+                    <label for="hosting">
+                        <input
+                            type="radio"
+                            name="breadcrumb"
+                            id="hosting"
+                            checked
+                        >
+                        <span class="crumbs__item--label">Hosting</span>
+                    </label>
+                </li>
+                <li class="crumbs__item">
+                    <label for="domain">
+                        <input
+                            type="radio"
+                            name="breadcrumb"
+                            id="domain"
+                        >
+                        <span class="crumbs__item--label">Domain</span>
+                    </label>
+                </li>
+                <li class="crumbs__item">
+                    <label for="seo">
+                        <input
+                            type="radio"
+                            name="breadcrumb"
+                            id="seo"
+                        >
+                        <span class="crumbs__item--label">SEO</span>
+                    </label>
+                </li>
+                <li class="crumbs__item">
+                    <label for="email">
+                        <input
+                            type="radio"
+                            name="breadcrumb"
+                            id="email"
+                        >
+                        <span class="crumbs__item--label">Email</span>
+                    </label>
+                </li>
+            </ul>
+
+            <!--  Topper Cards  -->
+
+            <div class="topper__card" id="card-hosting">
+                <h1 class="topper__title">
+                    Premium Web Hosting for Your Website
+                </h1>
+                <p class="topper__text">
+                    Blazing fast web hosting for individuals and businesses of all
+                    sizes backed by 24x7x365 Support.
+                </p>
+            </div>
+
+            <div class="topper__card topper__card--hidden" id="card-domain">
+                <h2 class="topper__title">
+                    Any Domain Names You Like for Your Website
+                </h2>
+                <p class="topper__text">
+                    Cute domain names for individuals and
+                    businesses of all sizes backed by 24x7x365 Support.
+                </p>
+            </div>
+
+            <div class="topper__card topper__card--hidden" id="card-seo">
+                <h2 class="topper__title">
+                    Super SEO for Your Website</h2>
+                <p class="topper__text">
+                    Super SEO for individuals and
+                    businesses of all sizes backed by 24x7x365 Support.
+                </p>
+            </div>
+
+            <div
+                class="topper__card topper__card--hidden" id="card-email">
+                <h2 class="topper__title">Email for Your Website</h2>
+                <p class="topper__text">
+                    Email for individuals and
+                    businesses of all sizes backed by 24x7x365 Support.
+                </p>
+            </div>
+
+            <!--  Topper Buttons  -->
+            <div class="topper__button-group">
+                <button type="button" class="topper__button topper__button--account">
+                    Create an Account
+                </button>
+                <button type="button"
+                        class="topper__button topper__button--plan">
+                    <a href="#prices">Choose your plan</a>
+                </button>
+            </div>
+        </div>
+        <img
+            class="topper__image"
+            src="src/assets/topper/topper-image.png"
+            alt="Image"
+        >
+    </section>
+
+    <!--  Why us  -->
+    <section class="why-us">
+        <div class="why-us__section">
+            <div class="why-us__info info">
+                <h2 class="info__title">True Cloud Web Hosting</h2>
+                <p class="info__text">
+                    True Cloud Web Hosting All of the hosting packages we offer are deployed instantly on our SSD powered cloud. We don’t use dedicated servers that operate on single pieces of hardware. Our entire infrastructure is built to be reliable, secure, and scalable.
+                </p>
+            </div>
+
+            <div class="why-us__logos logos">
+                <img
+                    src="src/assets/why-us/cpanel-logo.png"
+                    alt="CPanel Partner Logo"
+                    class="logos__logo"
+                >
+                <img
+                    src="src/assets/why-us/immunify-logo.png"
+                    alt="Immunify360 Partner Logo"
+                    class="logos__logo"
+                >
+                <img
+                    src="src/assets/why-us/litespeed-logo.png"
+                    alt="LiteSpeed Partner Logo"
+                    class="logos__logo"
+                >
+                <img
+                    src="src/assets/why-us/softaculous-logo.png"
+                    alt="Softaculous Partner Logo"
+                    class="logos__logo"
+                >
+                <img
+                    src="src/assets/why-us/wp-logo.png"
+                    alt="WordPress Partner Logo"
+                    class="logos__logo"
+                >
+                <img
+                    src="src/assets/why-us/cf-logo.png"
+                    alt="CloudFlare Partner Logo"
+                    class="logos__logo"
+                >
+            </div>
+        </div>
+
+        <div class="why-us__section why-us__info-cards">
+            <div class="info-card info-card--uptime">
+                <p class="info-card__title">99.9% Uptime</p>
+                <p class="info-card__text">We Keep Your Web build
+                    Online
+                    24x7x365.
+                    Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+            <div class="info-card info-card--hosting">
+                <p class="info-card__title">Blazing Fast Web Hosting</p>
+                <p class="info-card__text">We Keep Your Web build
+                    Online
+                    24x7x365.
+                    Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+            <div class="info-card info-card--ssl">
+                <p class="info-card__title">Free SSL Certificates</p>
+                <p class="info-card__text">We Keep Your Web build
+                    Online
+                    24x7x365.
+                    Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+            <div class="info-card info-card--support">
+                <p class="info-card__title">24x7 Friendly Support</p>
+                <p class="info-card__text">We Keep Your Web build
+                    Online
+                    24x7x365.
+                    Downtime not only costs you lost visitors but also damages your reputation and search engine rankings.</p>
+            </div>
+        </div>
+    </section>
+
+    <!--  Pricing  -->
+
+    <section class="pricing" id="prices">
+        <h2 class="pricing__title">
+            Ready to get started with Lemon Wares?
+        </h2>
+        <p class="pricing__subtitle">
+            Choose the package that suits you
+        </p>
+
+        <!--  Checkbox-switch monthly-yearly  -->
+
+        <div class="pricing__switch">
+            <span>Monthly</span>
+            <label for="price-period">
+                <input
+                    class="custom-switch"
+                    type="checkbox"
+                    name="price-period"
+                    id="price-period"
+                >
+            </label>
+            <span class="pricing__switch--yearly">Yearly</span>
+        </div>
+
+        <!--  Basic/premium tabs  -->
+        <ul class="pricing__types">
+            <li class="pricing__type">
+                <label for="basic">
+                    <input
+                        type="radio"
+                        name="pricing-type"
+                        id="basic"
+                        checked
+                    >
+                    <span class="pricing__type--label">Basic</span>
+                </label>
+            </li>
+            <li class="pricing__type">
+                <label for="premium">
+                    <input
+                        type="radio"
+                        name="pricing-type"
+                        id="premium"
+                        checked
+                    >
+                    <span class="pricing__type--label">Premium</span>
+                </label>
+            </li>
+        </ul>
+
+        <div class="pricing__cards">
+            <div class="card">
+                <p class="card__title">
+                    Starter
+                </p>
+                <p class="card__description">
+                    with all your customers via all
+                    conversation channels in one central dashboard.
+                </p>
+                <p class="card__price" id="price-starter">
+                    $2.80
+                </p>
+                <p class="card__per-period"
+                >
+                    Per month
+                </p>
+
+                <button type="button" class="card__button">
+                    Choose this Plan
+                </button>
+
+                <ul class="card__list">
+                    <li class="card__list-item">
+                        2GB SSD
+                    </li>
+                    <li class="card__list-item">
+                        10GB Bandwidth
+                    </li>
+                    <li class="card__list-item">
+                        15 Email Accounts
+                    </li>
+                    <li class="card__list-item">
+                        Unlimited Database
+                    </li>
+                    <li class="card__list-item">
+                        4 Subdomains
+                    </li>
+                    <li class="card__list-item">
+                        1 Parked Domain
+                    </li>
+                    <li class="card__list-item">
+                        2 Websites
+                    </li>
+                    <li class="card__list-item">
+                        Free SSL
+                    </li>
+                    <li class="card__list-item">
+                        Softaculous
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <p class="card__title">
+                    Standard
+                </p>
+                <p class="card__description">
+                    with all your customers via all
+                    conversation channels in one central dashboard.
+                </p>
+                <p class="card__price" id="price-standard">
+                    $4.20
+                </p>
+                <p class="card__per-period"
+                >
+                    Per month
+                </p>
+
+                <button type="button" class="card__button">
+                    Choose this Plan
+                </button>
+
+                <ul class="card__list">
+                    <li class="card__list-item">
+                        2GB SSD
+                    </li>
+                    <li class="card__list-item">
+                        10GB Bandwidth
+                    </li>
+                    <li class="card__list-item">
+                        15 Email Accounts
+                    </li>
+                    <li class="card__list-item">
+                        Unlimited Database
+                    </li>
+                    <li class="card__list-item">
+                        4 Subdomains
+                    </li>
+                    <li class="card__list-item">
+                        1 Parked Domain
+                    </li>
+                    <li class="card__list-item">
+                        2 Websites
+                    </li>
+                    <li class="card__list-item">
+                        Free SSL
+                    </li>
+                    <li class="card__list-item">
+                        Softaculous
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <p class="card__title">
+                    Supreme
+                </p>
+                <p class="card__description">
+                    with all your customers via all
+                    conversation channels in one central dashboard.
+                </p>
+                <p class="card__price" id="price-supreme">
+                    $7.00
+                </p>
+                <p class="card__per-period"
+                >
+                    Per month
+                </p>
+
+                <button type="button" class="card__button">
+                    Choose this Plan
+                </button>
+
+                <ul class="card__list">
+                    <li class="card__list-item">
+                        2GB SSD
+                    </li>
+                    <li class="card__list-item">
+                        10GB Bandwidth
+                    </li>
+                    <li class="card__list-item">
+                        15 Email Accounts
+                    </li>
+                    <li class="card__list-item">
+                        Unlimited Database
+                    </li>
+                    <li class="card__list-item">
+                        4 Subdomains
+                    </li>
+                    <li class="card__list-item">
+                        1 Parked Domain
+                    </li>
+                    <li class="card__list-item">
+                        2 Websites
+                    </li>
+                    <li class="card__list-item">
+                        Free SSL
+                    </li>
+                    <li class="card__list-item">
+                        Softaculous
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!--  Testimonials  -->
+
+    <section class="testimonials">
+        <h2 class="testimonials__title">Real Stories from Real Customers</h2>
+        <p class="testimonials__subtitle">Get inspired by these stories.</p>
+
+        <div class="testimonials__cards">
+            <div class="testimonial-card testimonial-card--c1">
+                <img src="/src/assets/testimonials/card1.png" alt="Logo 1"
+                     class="testimonial-card__logo">
+                <p class="testimonial-card__text">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elem
+                </p>
+                <p class="testimonial-card__sign">Floyd Miles</p>
+                <p class="testimonial-card__subsign">Vice President, CLI</p>
+            </div>
+
+            <div class="testimonials__cards--split">
+                <div class="testimonial-card testimonial-card--c2">
+                    <img
+                        src="/src/assets/testimonials/card2.png" alt="Logo 2"
+                        class="testimonial-card__logo">
+                    <p class="testimonial-card__text">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elem
+                    </p>
+                    <p class="testimonial-card__sign">Jane Cooper</p>
+                    <p class="testimonial-card__subsign">CEO, JPNL</p>
+                </div>
+
+                <div class="testimonial-card testimonial-card--c3">
+                    <img
+                        src="/src/assets/testimonials/card3.png" alt="Logo 3"
+                        class="testimonial-card__logo">
+                    <p class="testimonial-card__text">
+                        LemonWares saved our time in Hosting my company page. </p>
+                    <p class="testimonial-card__sign">Kristin Watson</p>
+                    <p class="testimonial-card__subsign">Co-Founder, LeeveOn Branding</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--  CTA  -->
+
+    <section class="cta">
+        <div class="cta__decoration cta__decoration--top">
+
+        </div>
+        <div class="cta__decoration cta__decoration--left">
+
+        </div>
+        <div class="cta__decoration cta__decoration--right">
+
+        </div>
+
+        <h2 class="cta__title">We're here to make your website awesome.</h2>
+        <button type="button" class="cta__button">Get in touch with us</button>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer__section">
+        <div class="footer__column">
+            <img src="/src/assets/footer/logo.png" alt="Logo" class="footer__logo">
+            <p class="footer__text">Lorem ipsum dolor sit amet, consectetur
+                adipiscing elit ut
+                aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor rhoncus dolor purus non enim praesent elem</p>
+        </div>
+
+        <ul class="footer__column">
+            <li class="footer__column--title">Service</li>
+            <li><a href="#">Domain</a></li>
+            <li><a href="#">Shared Hosting</a></li>
+            <li><a href="#">Cloud Hosting</a></li>
+            <li><a href="#">Private Hosting</a></li>
+        </ul>
+        <ul class="footer__column">
+            <li class="footer__column--title">Hosting</li>
+            <li><a href="#">Cheap Hosting</a></li>
+            <li><a href="#">Hosting Wordpress</a></li>
+            <li><a href="#">Email Hosting</a></li>
+            <li><a href="#">Hosting Unlimited</a></li>
+        </ul>
+        <ul class="footer__column">
+            <li class="footer__column--title">Company</li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Career</a></li>
+            <li><a href="#">Contact Us</a></li>
+        </ul>
+        <ul class="footer__column">
+            <li class="footer__column--title">Help</li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Help support</a></li>
+        </ul>
+
+    </div>
+        <p class="footer__text footer__text--bottom">Built by Jeremiah with
+            <span
+                class="footer__text--heart"><img
+                src="/src/assets/footer/heart.png"
+                alt="heart"></span>
+            in Lagos. Copyright 2021</p>
+    </div>
+
+
+</footer>
+
+<script type="module" src="src/scripts/index.ts"></script>
+</body>
+</html>

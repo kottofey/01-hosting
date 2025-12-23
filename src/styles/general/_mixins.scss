@@ -1,0 +1,9 @@
+@use './vars' as *;
+
+@mixin info-card() {
+  content: '';
+
+  width: 100px;
+  height: 100px;
+  margin-bottom: 12px;
+}

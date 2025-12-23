@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SshConfigs">
+    <configs>
+      <sshConfig host="myvps" id="6bd85002-fe6a-4e5a-994b-6e055756be6e" keyPath="$USER_HOME$/.ssh/sphere" port="22" nameFormat="DESCRIPTIVE" username="kottofey" useOpenSSHConfig="true" />
+    </configs>
+  </component>
+</project>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="7842d9c4-6460-4ef1-9798-8de82bb77de6" name="myvps" url="https://hosters.romeokontakt.ru">
+        <fileTransfer accessType="SFTP" host="myvps" port="22" sshConfigId="6bd85002-fe6a-4e5a-994b-6e055756be6e" sshConfig="kottofey@myvps:22 key" keyPair="true">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" isUseRsync="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>

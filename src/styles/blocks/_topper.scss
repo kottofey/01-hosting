@@ -1,0 +1,146 @@
+@use '../globals' as *;
+
+.topper {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 80px;
+
+  &__card {
+
+    &--hidden {
+      display: none;
+    }
+  }
+
+  &__crumbs {
+    margin-bottom: 30px;
+  }
+
+  &__title {
+    display: flex;
+    height: auto;
+
+    font-size: 64px;
+    font-weight: 700;
+    line-height: 77.5px;
+  }
+
+  &__image  {
+    min-width: 552px;
+    height: auto;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    height: 504px;
+  }
+
+  &__text {
+    display: flex;
+
+    width: 450px;
+    margin-right: 80px;
+
+    margin-bottom: 60px;
+
+    color: $color-text-gray;
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 28px;
+  }
+
+  &__button-group {
+    margin-top: auto;
+  }
+
+  &__button {
+    width: 160px;
+    height: 48px;
+
+    border-radius: 8px;
+
+    &--account {
+      margin-right: 24px;
+
+      background-color: $color-accent;
+      box-shadow: 0 0 64px 0 rgba(176, 0, 0, 0.3);
+
+      color: $color-text-white;
+      font-size: 14px;
+    }
+
+    &--plan {
+      border: 1px solid #000;
+
+      background: none;
+    }
+  }
+}
+
+.crumbs {
+  display: flex;
+  flex-direction: row;
+  column-gap: 15px;
+
+  &__item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: $color-gray;
+
+    &--label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    & > label > input {
+      all: unset;
+      //appearance: none;
+    }
+
+    & > label > input + span {
+      color: $color-gray;
+
+      &:after {
+        content: "";
+
+        display: flex;
+
+        position: relative;
+        bottom: -3px;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        height: 2px;
+
+        border-bottom: 2px solid $color-gray;
+      }
+    }
+
+    & > label > input:checked + span {
+      color: $color-accent;
+
+      &:after {
+        content: "";
+
+        display: flex;
+
+        position: relative;
+        bottom: -3px;
+        align-items: center;
+        justify-content: center;
+        width: 80%;
+        height: 2px;
+
+        border-bottom: 2px solid $color-accent;
+      }
+    }
+  }
+}
